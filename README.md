@@ -1,115 +1,38 @@
-# Mathew Sekanjako — Founder. Builder.
+# Mathew Sekanjako
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sekanjako-mathew)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sekanjakomathew3.0@gmail.com)
-[![Peechz](https://img.shields.io/badge/Peechz-FF6B6B?style=flat-square&logo=vercel&logoColor=white)](https://peechz.com)
-[![Psalms23Wave](https://img.shields.io/badge/Psalms23Wave-000000?style=flat-square&logo=react&logoColor=white)](https://www.psalms23wave.com)
+**Software engineer at Carlisle Printing · AI researcher at Psalms23Wave**
 
-> TypeScript · Python · React Native · Next.js · Supabase · FastAPI · AI/ML
-> **I ship products that real people use.** From a national government platform in Ghana, to a university in Ohio, to couples on the iOS App Store.
+I build software for people most technology isn't built for.
 
----
+My work spans agentic AI, machine learning, full-stack engineering and financial systems. I teach language models to understand Luganda, build AI agents that design buildings and help people find work, and develop mobile payment tools for businesses in Ghana.
 
-## Try What I've Built
+[Portfolio](https://www.sekanjakomathew.com/) · [Résumé](https://www.sekanjakomathew.com/Mathew-Sekanjako-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sekanjako-mathew/) · [Email](mailto:sekanjakomathew3.0@gmail.com)
 
-▶️ **[Peechz — the 60-second video platform replacing the tech resume](https://peechz.com)**
+## From one prompt to a 3D building
 
----
+<a href="https://www.sekanjakomathew.com/projects/agentic-design"><img src="https://www.sekanjakomathew.com/barnbuild/preview.jpg" width="360" alt="Watch BarnbuildMCP design a red horse barn with a raised center aisle"></a>
 
-## Traction That Matters
+**[Watch the 65-second BarnbuildMCP demo](https://www.sekanjakomathew.com/projects/agentic-design)**
 
-| Signal | Why it's rare |
-|---|---|
-| 🌍 **Government-Commissioned** | **CILGD** — National membership operating system built directly for Hon. Felix Mensah Nii Anang-La, former Mayor of Tema & former NALAG President, Ghana. |
-| 📱 **iOS App Store — 11.4%** | **P31** — Live on the App Store with an 11.4% organic impression-to-download conversion rate (industry average is 2–5%). |
-| 🏛️ **University Deployment** | **AkademData** — Running live at Mount Vernon Nazarene University. Processing 4,600 enrollment records for 2,700 students with zero parse errors. |
-| 🥇 **Ohio Hackathon 2025** | **Most Original Product** — Peechz, winning against AI tooling, social platforms, and dev infra. |
-| 🤖 **AI/ML Research** | **Alkebulan AI** — Fine-tuned Mistral-7B for five Ugandan languages (Luganda, Iteso, Runyankore, Acholi, Ateso). Published on HuggingFace. |
+I asked BarnbuildMCP to design a 36 × 48 ft horse barn. In the demo, the roof lifts to reveal six stalls and a tack room, then the view switches to a dimensioned floor plan and four elevations. I built 23 MCP tools so the agent can edit the 3D model and check the geometry as it works.
 
----
+## Selected projects
 
-## The Work & How I Think
+- **[Tukole MCP](https://github.com/mathewisrich/TukoleMCP)** helps people find jobs directly on company career pages, tailor a résumé using their own facts and fill out applications locally. The applicant decides when to submit.
+- **[Alkebulan AI](https://github.com/Psalms23Wave/AlkebulanAI)** is my research on African language models and tokenizers. In one [LugaFlow 3 experiment](https://www.sekanjakomathew.com/#research), I trained Qwen3 on Luganda. Its accuracy on a noun-class agreement test rose from 55.6% to 98.8% across 1,314 sentence pairs.
+- **[Ruach Pay](https://www.sekanjakomathew.com/projects/ruach-pay)** is a recurring payment system I’m testing in the MTN Mobile Money sandbox. If a request times out, it checks the original transaction to avoid charging the customer twice.
+- **[AkademData](https://github.com/mathewisrich/akademdata-open-source)** turns enrollment spreadsheets into reports at Mount Vernon Nazarene University. Staff can trace each number back to its source.
 
-### [Peechz — Pitch. Match. Build.](https://peechz.com)
-Short-form video pitch platform that replaces the tech resume. A custom AI routing engine matches builders directly with recruiters and investors.
-👉 **[Read the Full Architecture Case Study](https://github.com/mathewisrich/Peechz-Architecture)**
+<details>
+<summary>More projects and engineering notes</summary>
 
-> **The PTCHD Metric:** I rejected vanity views. A pitch is only counted as "PTCHD" when someone watches at least 50% of it or takes a high-intent action (saving/commenting) — optimizing for meaningful attention.
-> **How the AI works:** I built the **Sekan Algorithm** as a 3-layer hybrid routing system: a Searcher generates discovery metadata, a Detector records behavioral signals (watch depth/actions), and a Recommender ranks feeds deterministically to avoid LLM latency.
-> **Why it's hard:** Real-time video feeds are a distributed systems problem; counts, matches, and chat must sync without creating an API storm.
-> **How I solved it:** I used singleton client managers with 30-second batch flushing to **eliminate ~95% of API chatter**. Postgres `AFTER INSERT OR DELETE` triggers with `SECURITY DEFINER` functions — plus a `supabase_realtime` publication — keep counts atomic and the UI live under concurrent load, with zero application-layer counter sync.
+- [Peechz](https://www.sekanjakomathew.com/projects/peechz) matches builders with recruiters through short video pitches. It won Most Original Project at HackOHI/O 2025.
+- [P31](https://www.sekanjakomathew.com/projects/p31) gives couples a private space for prayer, voice notes and offline Bible reading.
+- [CILGD](https://www.sekanjakomathew.com/projects/cilgd) brings membership registration and dues payments together for local government professionals in Ghana.
+- [Measuring a Luganda tokenizer](https://www.sekanjakomathew.com/notes/measuring-a-luganda-tokenizer) shows how often two tokenizers split words at grammar boundaries and where plain SentencePiece still wins.
 
-**Stack:** Next.js 15 · TypeScript · FastAPI (Python) · Supabase Realtime · Cloudflare R2 · Groq AI (Llama 3.3 + GPT-OSS 20B)
+</details>
 
----
-
-### [P31 — Proverbs 31 Christian Couples App](https://apps.apple.com/us/app/p31/id6759008572)
-Faith-grounded mobile app featuring real-time ephemeral voice walkie-talkies and shared offline Bible integration.
-
-> **Why it's hard:** Enforcing a strict 1-to-1 relationship in a multi-tenant database usually requires complex JOINs or heavy middleware.
-> **How I solved it:** I embedded a shared `coupleid` UUID directly into the users table upon pairing, making the RLS policy a single line across the entire database:
-
-```sql
--- My Zero-JOIN RLS policy used across every table in P31.
--- Because coupleid lives on users, this one line scales securely without JOINs.
-(coupleid = (SELECT coupleid FROM users WHERE id = auth.uid()))
-```
-
-**Stack:** React Native · Expo SDK 54 · Supabase · TenTap · SQLite
-
----
-
-### [CILGD — Chartered Institute of Local Governance and Development](https://cilgd.org)
-Digital operating system for Ghana's premier local governance professional institute, replacing paper forms and WhatsApp workflows with a mobile-first platform.
-
-> **Why it's hard:** Synchronizing payment-gateway onboarding with mid-year proration logic and national "good-standing" compliance requirements.
-> **How I solved it:** Fully implemented **Paystack with HMAC SHA-512 webhook verification**. Built a multi-grade architecture where membership privileges are derived entirely via server-side database triggers, preventing client-side tampering.
-
-**Stack:** React Native · Supabase · Next.js · Paystack
-
----
-
-### AkademData — University Enrollment Analytics
-👉 **[GitHub Repo](https://github.com/mathewisrich/akademdata-open-source)** · 📦 **[NPM Package](https://www.npmjs.com/package/akademdata-open-source)**
-
-Drag-and-drop Excel ingestion pipeline that parses complex IPEDS, HLC, ODHE, and NC-SARA compliance formats without preprocessing.
-
-> **Impact:** Saves 20–40 hours/month of manual Excel compliance work per institution. $0 licensing vs. $10K–$70K/yr incumbents.
-
-**Stack:** ExcelJS · Prisma · SQLite · Node.js · React
-
----
-
-### [Alkebulan AI — Indigenous Language Model](https://huggingface.co/Psalms23Wave/Alkebulan-AI)
-Fine-tuned Mistral-7B for five under-resourced Ugandan languages: **Luganda, Iteso, Runyankore, Acholi, and Ateso.** Trained on parallel English↔local datasets for translation and basic interaction.
-
-> **Research Focus:** Morphological analysis, syllable distribution, and OOV rate optimization for agglutinative Bantu syntax. Training on RunPod RTX A6000 and Google Cloud T4/A100 GPUs.
-
-**Stack:** HuggingFace Transformers · PEFT · bitsandbytes · Datasets · SentencePiece
-
----
-
-## Tech Stack
-**Languages:** TypeScript, Python, SQL, JavaScript, Java, C++
-**Frontend/Mobile:** React, Next.js 15, React Native, Expo SDK 54, Tailwind CSS
-**Backend:** FastAPI, Node.js, Prisma
-**Data/Infra:** PostgreSQL, Supabase (Auth/Realtime/Storage), Cloudflare R2, CDN
-**AI/ML:** Groq API, HuggingFace, QLoRA, SentencePiece, Mistral-7B
-**Payments:** Paystack
-
----
-
-## Currently
-- **Education:** BS in Cybersecurity & Master's coursework in IT Management at Mount Vernon Nazarene University (May 2026). Previously studied Electrical & Electronics Engineering, Mathematics, and Physics at Eastern Nazarene College.
-- **Building:** Pushing Peechz toward full launch and P31 Android build.
-- **Open to:** Founding engineer roles, YC Summer 2026 Batch, and high-impact technical consulting.
-
----
-
-## Let's Build Something
-I reply to people who want to ship fast.
-- **Email:** [sekanjakomathew3.0@gmail.com](mailto:sekanjakomathew3.0@gmail.com)
-- **LinkedIn:** [sekanjako-mathew](https://linkedin.com/in/sekanjako-mathew)
-- **Company:** [Psalms23Wave LLC](https://www.psalms23wave.com)
+**Tools I use** · TypeScript, Python, SQL, PHP, React, Next.js, React Native, Node.js, PostgreSQL, Three.js, Playwright and PyTorch
 
 *Through Christ Jesus I am made a Child of God. I build to serve.*
